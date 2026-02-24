@@ -1,0 +1,578 @@
+/* ============================================
+   COMPREHENSIVE DARK MODE OVERRIDES
+   ============================================ */
+
+/* ========== GLOBAL STYLES ========== */
+.dark-mode {
+  color-scheme: dark;
+}
+
+.dark-mode body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* ========== EXPENSE TRACKER ========== */
+.dark-mode .expense-tracker {
+  background: var(--bg-primary);
+}
+
+.dark-mode .tracker-container {
+  background: var(--bg-primary);
+}
+
+/* ========== CARDS ========== */
+.dark-mode .card,
+.dark-mode .summary-card,
+.dark-mode .category-card,
+.dark-mode .budget-card,
+.dark-mode .trend-card,
+.dark-mode .expense-item,
+.dark-mode .chart-card {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.dark-mode .card:hover,
+.dark-mode .expense-item:hover,
+.dark-mode .chart-card:hover {
+  box-shadow: var(--shadow-hover) !important;
+}
+
+/* ========== TYPOGRAPHY ========== */
+/* Primary Headers */
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode .analytics-header h1,
+.dark-mode .reports-header h1,
+.dark-mode .settings-container h1,
+.dark-mode .profile-header h1,
+.dark-mode .chart-card h2,
+.dark-mode .card h2,
+.dark-mode .category-stats h2,
+.dark-mode .budget-tracker h2,
+.dark-mode .monthly-trends h2 {
+  color: var(--text-primary) !important;
+}
+
+/* Secondary Headers and Labels */
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode label,
+.dark-mode .form-label,
+.dark-mode .filter-group label,
+.dark-mode .control-group label,
+.dark-mode .setting-info h3,
+.dark-mode .stat-name,
+.dark-mode .category-name,
+.dark-mode .budget-month,
+.dark-mode .expense-item-title {
+  color: var(--text-primary) !important;
+}
+
+/* Paragraph and Secondary Text */
+.dark-mode p,
+.dark-mode span,
+.dark-mode .setting-info p,
+.dark-mode .setting-description,
+.dark-mode .stat-percentage,
+.dark-mode .expense-item-desc,
+.dark-mode .expense-date,
+.dark-mode .expense-category,
+.dark-mode .budget-info span,
+.dark-mode .trend-month,
+.dark-mode .summary-label,
+.dark-mode .profile-info p,
+.dark-mode .account-info p,
+.dark-mode .stat-label,
+.dark-mode .category-percent,
+.dark-mode .no-data {
+  color: var(--text-secondary) !important;
+}
+
+/* Tertiary/Muted Text */
+.dark-mode .text-muted,
+.dark-mode .empty-state,
+.dark-mode small {
+  color: var(--text-tertiary) !important;
+}
+
+/* ========== FORM ELEMENTS ========== */
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea,
+.dark-mode .form-input,
+.dark-mode .search-input,
+.dark-mode .currency-select,
+.dark-mode .month-selector input {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+  color: var(--text-tertiary) !important;
+  opacity: 0.7;
+}
+
+.dark-mode input:focus,
+.dark-mode select:focus,
+.dark-mode textarea:focus {
+  background-color: var(--bg-card) !important;
+  border-color: var(--accent-primary) !important;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.1) !important;
+}
+
+.dark-mode input:disabled,
+.dark-mode select:disabled,
+.dark-mode textarea:disabled {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-tertiary) !important;
+  opacity: 0.6;
+}
+
+/* ========== TABLES ========== */
+.dark-mode table {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode thead {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark-mode th {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode td {
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.dark-mode tbody tr:hover {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* ========== MODALS ========== */
+.dark-mode .modal-overlay {
+  background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.dark-mode .modal-content {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .modal-header {
+  border-bottom-color: var(--border-color) !important;
+}
+
+.dark-mode .modal-header h2 {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .modal-footer {
+  border-top-color: var(--border-color) !important;
+}
+
+/* ========== FILTERS & SEARCH ========== */
+.dark-mode .filters-container {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .search-bar {
+  background-color: var(--bg-card) !important;
+}
+
+/* ========== CATEGORY STATS ========== */
+.dark-mode .category-stats {
+  background-color: transparent !important;
+}
+
+.dark-mode .stats-grid .stat-card {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .stat-card .stat-name {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .stat-card .stat-amount {
+  color: var(--accent-primary) !important;
+  font-weight: 600;
+}
+
+.dark-mode .stat-card .stat-percentage {
+  color: var(--text-secondary) !important;
+}
+
+/* ========== BUDGET TRACKER ========== */
+.dark-mode .budget-tracker {
+  background-color: transparent !important;
+}
+
+.dark-mode .budget-card {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .budget-month {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .budget-amount,
+.dark-mode .spent-amount {
+  color: var(--text-secondary) !important;
+}
+
+.dark-mode .budget-progress {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* ========== SUMMARY CARDS ========== */
+.dark-mode .summary-cards {
+  background-color: transparent !important;
+}
+
+.dark-mode .summary-card {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .summary-label {
+  color: var(--text-secondary) !important;
+}
+
+.dark-mode .summary-value {
+  color: var(--text-primary) !important;
+  font-weight: 600;
+}
+
+/* ========== MONTHLY TRENDS ========== */
+.dark-mode .monthly-trends {
+  background-color: transparent !important;
+}
+
+.dark-mode .trend-item {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .trend-month {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .trend-amount {
+  color: var(--text-secondary) !important;
+}
+
+/* ========== EXPENSE ITEMS ========== */
+.dark-mode .expense-item {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .expense-item:hover {
+  background-color: var(--bg-secondary) !important;
+  transform: translateY(-2px);
+}
+
+.dark-mode .expense-item-title {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .expense-amount {
+  color: var(--accent-primary) !important;
+  font-weight: 600;
+}
+
+.dark-mode .expense-date,
+.dark-mode .expense-category {
+  color: var(--text-secondary) !important;
+}
+
+/* ========== PROFILE PAGE ========== */
+.dark-mode .profile-container {
+  background-color: var(--bg-card) !important;
+}
+
+.dark-mode .profile-avatar {
+  background: var(--gradient-primary) !important;
+  color: white !important;
+}
+
+.dark-mode .stat-icon {
+  opacity: 0.9;
+}
+
+.dark-mode .achievement-card {
+  background-color: var(--bg-secondary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .achievement-card:hover {
+  border-color: var(--accent-primary) !important;
+}
+
+.dark-mode .achievement-card h3 {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .achievement-card p {
+  color: var(--text-secondary) !important;
+}
+
+.dark-mode .category-breakdown {
+  background-color: transparent !important;
+}
+
+.dark-mode .category-item {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark-mode .category-bar {
+  background-color: var(--bg-primary) !important;
+}
+
+.dark-mode .category-fill {
+  background: var(--gradient-primary) !important;
+}
+
+/* ========== SETTINGS PAGE ========== */
+.dark-mode .settings-container {
+  background-color: var(--bg-card) !important;
+}
+
+.dark-mode .settings-section {
+  border-bottom-color: var(--border-color) !important;
+}
+
+.dark-mode .setting-item {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark-mode .setting-item-column {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark-mode .account-info {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark-mode .account-info strong {
+  color: var(--accent-primary) !important;
+}
+
+/* Toggle Switch */
+.dark-mode .slider {
+  background-color: var(--bg-primary) !important;
+}
+
+.dark-mode input:checked + .slider {
+  background: var(--gradient-primary) !important;
+}
+
+/* ========== ANALYTICS PAGE ========== */
+.dark-mode .analytics-container {
+  background-color: transparent !important;
+}
+
+.dark-mode .month-selector label {
+  color: var(--text-secondary) !important;
+}
+
+/* ========== REPORTS PAGE ========== */
+.dark-mode .reports-container {
+  background-color: transparent !important;
+}
+
+.dark-mode .report-controls {
+  background-color: var(--bg-card) !important;
+}
+
+.dark-mode .report-item {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .report-title {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .report-subtitle {
+  color: var(--text-secondary) !important;
+}
+
+/* ========== BUTTONS ========== */
+/* Primary Buttons - Keep gradient */
+.dark-mode .btn-primary,
+.dark-mode .add-expense-btn,
+.dark-mode .generate-btn,
+.dark-mode .save-btn,
+.dark-mode .submit-btn,
+.dark-mode .btn-export {
+  color: white !important;
+  background: var(--gradient-primary) !important;
+}
+
+/* Secondary Buttons */
+.dark-mode .btn-secondary {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .btn-secondary:hover {
+  background-color: var(--bg-card) !important;
+}
+
+/* Success Buttons */
+.dark-mode .btn-success,
+.dark-mode .btn-import {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important;
+  color: white !important;
+}
+
+/* Danger Buttons */
+.dark-mode .btn-danger,
+.dark-mode .delete-btn {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%) !important;
+  color: white !important;
+}
+
+/* Edit Buttons */
+.dark-mode .edit-btn {
+  background-color: var(--accent-primary) !important;
+  color: white !important;
+}
+
+/* ========== SIDEBAR ========== */
+/* Keep sidebar gradient beautiful in both modes */
+.dark-mode .sidebar {
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dark-mode .sidebar-logo,
+.dark-mode .nav-link,
+.dark-mode .nav-icon,
+.dark-mode .nav-label,
+.dark-mode .logout-btn-sidebar {
+  color: white !important;
+}
+
+.dark-mode .nav-link.active {
+  background: rgba(255, 255, 255, 0.25) !important;
+  color: white !important;
+}
+
+.dark-mode .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* ========== MAIN CONTENT ========== */
+.dark-mode .main-content {
+  background-color: var(--bg-primary) !important;
+}
+
+/* ========== GRADIENT STAT CARDS ========== */
+/* Keep gradient stat cards with white text */
+.dark-mode .stat-card[style*="linear-gradient"],
+.dark-mode .stat-card[style*="gradient"] {
+  color: white !important;
+}
+
+.dark-mode .stat-card[style*="gradient"] h3,
+.dark-mode .stat-card[style*="gradient"] p,
+.dark-mode .stat-card[style*="gradient"] span,
+.dark-mode .stat-card[style*="gradient"] .stat-value {
+  color: white !important;
+}
+
+/* ========== SCROLLBARS ========== */
+.dark-mode ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+  background-color: var(--bg-secondary);
+}
+
+.dark-mode ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+.dark-mode ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 5px;
+}
+
+.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* ========== LINKS ========== */
+.dark-mode a {
+  color: var(--accent-primary);
+}
+
+.dark-mode a:hover {
+  color: var(--accent-primary);
+  opacity: 0.8;
+}
+
+/* ========== BORDERS & DIVIDERS ========== */
+.dark-mode hr,
+.dark-mode .divider {
+  border-color: var(--border-color) !important;
+}
+
+/* ========== TOOLTIPS & POPOVERS ========== */
+.dark-mode .tooltip,
+.dark-mode .popover {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* ========== BADGES & CHIPS ========== */
+.dark-mode .badge,
+.dark-mode .chip {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* ========== LOADING STATES ========== */
+.dark-mode .loading,
+.dark-mode .skeleton {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* ========== SPECIAL CASES ========== */
+/* Auth pages - keep gradient background */
+.dark-mode .auth-container {
+  background: var(--gradient-primary) !important;
+}
+
+.dark-mode .auth-card {
+  background-color: var(--bg-card) !important;
+}
+
+.dark-mode .auth-title {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .auth-subtitle {
+  color: var(--text-secondary) !important;
+}
+
